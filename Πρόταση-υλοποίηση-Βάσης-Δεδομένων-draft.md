@@ -21,4 +21,5 @@ Form table (περιέχει την φόρμα που θα φτιάξει ο υ�
 
 * last_modified
 * last_modified_by_user (ta last modified θα μπορούσαμε να τα έχουμε και σε log αρχείο ή table)
+* deleted :true/false
 
