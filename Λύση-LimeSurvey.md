@@ -5,3 +5,12 @@
 - copy/paste πολλές επιλογές : Υποστηρίζει δυνατότητα πχ σε drop down να κάνουμε copy/paste επιλογές (δηλαδή έχουμε δυνατότητα να δημιουργήσουμε μια δεύτερη εφαρμογή που θα έχει σκοπό την σύνδεση με τα συστήματα του Υπουργείου και εξαγωγή λίστας αποτελεσμάτων. (issue #5)
 - Δοκιμασμένο -δεν φαίνεται να φτάνει στο End Of Life
 - Φάινεται να έχει roles (?)
+
+
+
+####Plug-ins:
+#####Authentication:
+https://manual.limesurvey.org/Authentication_plugin_development
+-  Authdb Database authentication - this is the default method for all new LimeSurvey installations.info
+-  **Authwebserver Webserver authentication** - This one skips the login form, and provides methods for user creation. info
+-  **AuthLDAP LDAP** authentication - Adds a custom error message and relies on a user being present in the LimeSurvey database. info
