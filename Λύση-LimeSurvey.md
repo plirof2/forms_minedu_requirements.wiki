@@ -10,6 +10,7 @@
 
 ####Plug-ins:
 #####Authentication:
+?? Μας καλύπτει;??
 https://manual.limesurvey.org/Authentication_plugin_development
 -  Authdb Database authentication - this is the default method for all new LimeSurvey installations.info
 -  **Authwebserver Webserver authentication** - This one skips the login form, and provides methods for user creation. info
