@@ -25,4 +25,4 @@ Assign rights for a specific form to editor:
 * Επεξεργασία απαντήσεων https://manual.limesurvey.org/Exporting_results#Match_responses_from_different_surveys
 
 * **ΠΡΟΒΛΗΜΑ Limesurvey :Πολλαπλές σειρές απαντήσεων** από χρήστες χωρίς να γνωρίζουμε απο πρίν τον αριθμό τους (πχ δωστε μας στοιχεία για κάθε PC) . Υπάρχει workarround στο οποίο ορίζουμε εμείς μέγιστο αριθμό απαντήσεων. Μάλλον θα πρέπει να δουμε εαν μπορούμε να μετατρέψουμε ένα μεγάλο text box που έχει σε κάθε σειρά ένα αντικείμενο της απαντησης σε πχ JSON για να αποθηκεύονται όλα σε ένα field στην database. Θα κάνει πιο σύνθετο το query αλλα'αυτό μάλλον φτιάχεται με parser (έτσι και αλλιώς οταν εξάγουμε τέτοια δεδομένα σε excel έχουμε προβλημα).. (ϊσως : https://manual.limesurvey.org/Workarounds:_Survey_behaviour#Loop_question.28s.29 , https://www.limesurvey.org/forum/can-i-do-this-with-limesurvey/73497-looping-through-a-set-of-questions-sub-surveys 
-ή JSON plugin event AfterSurveyComplete)
+ή JSON plugin event AfterSurveyComplete API JsonWriter {. getLongAnswer().outputRecord()}, csvWriter)
