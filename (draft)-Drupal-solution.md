@@ -13,6 +13,6 @@ It actually can be done by "Enable per content node access control settings", wh
 ΝΑ ΔΙΕΡΕΥΝΗΘΕΙ : 
 * Loop questions (πχ. πόσα παιδιά και τα ονόματα τους)
 * Multiple Participants μέ copy/paste λίστας ή με εισαγωγή από csv/xls.LDAP..
-* CAS authentication ja-sig
+* CAS authentication ja-sig (έχει ήδη CAS video)
 * Να τρέξει το σενάριο ΑIΤΗΜΑ-CREATE EMPTY AND ASSIGN TO SPECIFIC USER - PUBLISH
 
