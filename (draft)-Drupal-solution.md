@@ -9,11 +9,13 @@ https://www.drupal.org/node/1526208
 It actually can be done by "Enable per content node access control settings", which is under "Structure > Content types > Edit Webform > Access Control".
 * Loop questions (πχ. πόσα παιδιά και τα ονόματα τους) Το 7 υποστηρίζει το βθγγυ Webform Multiple plugin https://ftp.drupal.org/files/projects/wfm-7.x-1.x-dev.tar.gz (Στο 7 είναι buggy στο 8 υποστηρίζεται)
 * CAS authentication ja-sig (έχει ήδη CAS module) ?
+* Πολλαπλες επιλογες (RadioButtons,DropDown,...) με copy/paste (ένα ζευγάρι key|value ανα σειρά) 
 
 ####ΝΑ ΔΙΕΡΕΥΝΗΘΕΙ : 
 * Multiple Participants μέ copy/paste λίστας ή με εισαγωγή από csv/xls.LDAP..
 * Δυνατότητες εξαγωγής αποτελεσμάτων
-* Τρόπος αποθήκευσης στην βάση (αν εαρκεί για μεγάλο όγκο)
+* Τρόπος αποθήκευσης στην βάση (αν αρκεί για μεγάλο όγκο)
 * Να τρέξει το σενάριο ΑIΤΗΜΑ-CREATE EMPTY AND ASSIGN TO SPECIFIC USER - PUBLISH
+* Δυναμικό γέμισμα combo-box (χαμηλή προτεραιότητα)
 
 ####NOTES:
