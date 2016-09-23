@@ -14,6 +14,8 @@ It actually can be done by "Enable per content node access control settings", wh
 * Loop questions (πχ. πόσα παιδιά και τα ονόματα τους) (Μάλλον στο 7 δεν υποστ. στο 8 υποστηρίζεται)-υπάρχει το buggy plugin https://ftp.drupal.org/files/projects/wfm-7.x-1.x-dev.tar.gz
 * Multiple Participants μέ copy/paste λίστας ή με εισαγωγή από csv/xls.LDAP..
 * CAS authentication ja-sig (έχει ήδη CAS video)
+* Δυνατότητες εξαγωγής αποτελεσμάτων
+* Τρόπος αποθήκευσης στην βάση (αν εαρκεί για μεγάλο όγκο)
 * Να τρέξει το σενάριο ΑIΤΗΜΑ-CREATE EMPTY AND ASSIGN TO SPECIFIC USER - PUBLISH
 
 ####NOTES:
