@@ -1,4 +1,4 @@
-
+### Απαραίτητα:
 * Views	7.x-3.14
 * Webform	7.x-4.14
 * Chaos tools	7.x-1.10
@@ -13,7 +13,7 @@
 
 
 
-### ΙΣΩΣ ΧΡΕΙΑΖΟΝΤΑΙ (να μπούν μόνο αν υπάρχει dependencie):
+### ΙΣΩΣ ΧΡΕΙΑΖΟΝΤΑΙ (να μπούν μόνο αν υπάρχει dependencies):
 * Webform Report	7.x-1.0	Allows users to create reports from webform data. (**κάνει σωστό export στο webforms multiple)**
 * Bulk Export	7.x-1.10 (chaos tools)
 * Views content panes	7.x-1.10 (Chaos Tools)
