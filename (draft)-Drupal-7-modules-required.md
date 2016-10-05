@@ -2,7 +2,7 @@
 * Views	7.x-3.14
 * Webform	7.x-4.14
 * Chaos tools	7.x-1.10
-* **webform_participants module** v001 (το δικό μας) http://ostmgmt.minedu.gov.gr/attachments/download/13/webform_participants-master161003test_install001.zip
+* **webform_participants module** v1.0fbeta (το δικό μας) http://ostmgmt.minedu.gov.gr/attachments/download/14/webform_participants_v10fbeta_161005a.zip
 * CAS	7.x-1.5  (Θέλει και το  phpCAS δες redmine http://ostmgmt.minedu.gov.gr/attachments/download/12/phpCAS-1.3.4.tgz
 αποσυμπίεσε το στο drupal/sites/all/libraries/CAS ώστε να φαίνεται μέσα το cas.php . Μετά στο configuration του drupal CAS module (/?q=admin/config/people/cas ) βάλε σαν παράμετρο Library directory: sites/all/libraries/CAS )
 * Webform authcode	7.x-1.1  (master password)
