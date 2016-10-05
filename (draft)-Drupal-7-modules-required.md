@@ -8,7 +8,7 @@
 * Webform authcode	7.x-1.1  (master password)
 * Webform Multiple	7.x-1.x-dev	Allows multiple entries per component.
 * Simple Mail	7.x-1.1	Email functionality for Drupal, simplified. (απαιτείται από webform invitation)
-* Token	7.x-1.6 (απαιτείται από webform invitation) 
+* Token	7.x-1.6 (απαιτείται από webform invitation και (νομίζω) ότι χρειάζεται για μπαίνει αυτόματα κείμενο πχ CAS-username , usermail) 
 *
 
 
