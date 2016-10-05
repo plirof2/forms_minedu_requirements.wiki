@@ -25,6 +25,7 @@
 * Webform Invitation	7.x-2.4+1-dev - Εδώ "πάτησε το module μας"
 * Webform Views Select	7.x-1.0-beta2
 * Localization update	7.x-2.0
+* Node Export Webform	7.x-1.0-rc4 (req Node Export : ίσως μας βοηθήσει να μεταφέρουμε φόρμες από το test στο production ... MONO για δοκιμές)
 
 #####Μη ενεργά:
 * Webform Default Fields	7.x-4.6 (ίσως μας χρειαστεί για προκαθορισμένα πεδία σε όλες τις φόρμες -θέλει τεστ)
