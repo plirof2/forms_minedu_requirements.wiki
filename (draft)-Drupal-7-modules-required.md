@@ -16,6 +16,7 @@
 
 ### ΙΣΩΣ ΧΡΕΙΑΖΟΝΤΑΙ (να μπούν μόνο αν υπάρχει dependencies):
 * Webform Report	7.x-1.0	Allows users to create reports from webform data. (**κάνει σωστό export στο webforms multiple)**
+* **CAS Attribute Tokens**	7.x-1.0-rc3+5-dev (Μας δίνει πρόσβαση σε επιπλέον token attributes LDAP,CAS)
 * Bulk Export	7.x-1.10 (chaos tools)
 * Views content panes	7.x-1.10 (Chaos Tools)
 * Services	7.x-3.17
